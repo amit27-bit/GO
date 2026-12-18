@@ -14,4 +14,10 @@ func main(){
 	temperatureFloat:= 32.268
 	temperatureInt:= int64(temperatureFloat)
 	fmt.Println(temperatureInt) 
+
+	const namecharacter = "kirito"
+	const surname = "kirigaya"
+	const fullname = namecharacter+" "+surname
+	fmt.Println(namecharacter, surname)
+	fmt.Println(fullname)
 }
